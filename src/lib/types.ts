@@ -77,6 +77,7 @@ export interface LaunchKPI {
   goodPoints: string;              // よかったこと（自分の所感）
   challenges: string;              // 課題・反省点
   learnings: string;               // 学び・気づき
+  customerVoices: string;          // お客様の声（購入理由、感想、よくある質問等）
 }
 
 // ── Project Model ──
@@ -117,6 +118,7 @@ export function createEmptyKPI(channels: Channel[]): LaunchKPI {
     goodPoints: '',
     challenges: '',
     learnings: '',
+    customerVoices: '',
   };
 }
 

@@ -276,6 +276,17 @@ export default function ProjectPage({ params }: { params: Promise<{ id: string }
                 className="w-full px-4 py-2.5 bg-white border border-[#E5E0D8] rounded-lg text-sm focus:outline-none focus:border-[#B8975A] resize-none"
               />
             </div>
+            <div>
+              <label className="block text-sm text-[#666660] mb-1">お客様の声</label>
+              <textarea
+                value={kpi.customerVoices}
+                onChange={e => updateField('customerVoices', e.target.value)}
+                placeholder="購入者から聞いた感想、購入の決め手、よくあった質問、迷いポイントなど..."
+                rows={4}
+                className="w-full px-4 py-2.5 bg-white border border-[#E5E0D8] rounded-lg text-sm focus:outline-none focus:border-[#B8975A] resize-none"
+              />
+              <p className="text-xs text-[#AAAAAA] mt-1">複数あれば箇条書きで。購入理由・迷いポイント・感想など何でもOK</p>
+            </div>
           </div>
         </Section>
 

@@ -30,12 +30,21 @@ body {
 ::-webkit-scrollbar-thumb:hover { background: #C0BAB0; }
 
 /* Markdown in report */
-.prose-report p { margin: 0.5em 0; }
-.prose-report ul { margin: 0.4em 0; padding-left: 1.4em; }
-.prose-report li { margin: 0.2em 0; }
-.prose-report strong { color: #B8975A; }
-.prose-report h2 { font-size: 1.25em; color: #1A1A1A; margin: 1.2em 0 0.4em; font-weight: 600; }
-.prose-report h3 { font-size: 1em; color: #B8975A; margin: 0.8em 0 0.3em; }
-.prose-report table { width: 100%; border-collapse: collapse; margin: 0.8em 0; }
-.prose-report th { text-align: left; padding: 0.5em 0.8em; border-bottom: 2px solid #E5E0D8; color: #666660; font-size: 0.875em; }
-.prose-report td { padding: 0.5em 0.8em; border-bottom: 1px solid #E5E0D8; }
+.prose-report { line-height: 1.9; font-size: 0.95rem; color: #333330; }
+.prose-report p { margin: 0.8em 0; }
+.prose-report ul { margin: 0.6em 0; padding-left: 1.6em; }
+.prose-report ol { margin: 0.6em 0; padding-left: 1.6em; }
+.prose-report li { margin: 0.4em 0; line-height: 1.8; }
+.prose-report li::marker { color: #B8975A; }
+.prose-report strong { color: #1A1A1A; }
+.prose-report h1 { font-size: 1.4em; color: #1A1A1A; margin: 2em 0 0.6em; padding-bottom: 0.4em; border-bottom: 2px solid #E5E0D8; font-weight: 600; }
+.prose-report h2 { font-size: 1.2em; color: #1A1A1A; margin: 2em 0 0.6em; padding-bottom: 0.3em; border-bottom: 1px solid #E5E0D8; font-weight: 600; }
+.prose-report h3 { font-size: 1.05em; color: #B8975A; margin: 1.5em 0 0.4em; font-weight: 600; }
+.prose-report h4 { font-size: 0.95em; color: #666660; margin: 1.2em 0 0.3em; font-weight: 600; }
+.prose-report table { width: 100%; border-collapse: collapse; margin: 1.2em 0; font-size: 0.88em; overflow-x: auto; display: block; }
+.prose-report thead { background: #F5F3F0; }
+.prose-report th { text-align: left; padding: 0.7em 1em; border-bottom: 2px solid #D5D0C8; color: #666660; font-size: 0.85em; font-weight: 600; white-space: nowrap; }
+.prose-report td { padding: 0.7em 1em; border-bottom: 1px solid #E5E0D8; vertical-align: top; line-height: 1.6; }
+.prose-report tr:hover td { background: #FAFAF8; }
+.prose-report blockquote { border-left: 3px solid #B8975A; padding: 0.5em 1em; margin: 1em 0; background: #F5F3F0; color: #666660; border-radius: 0 4px 4px 0; }
+.prose-report hr { border: none; border-top: 1px solid #E5E0D8; margin: 2em 0; }
